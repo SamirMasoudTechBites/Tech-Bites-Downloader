@@ -4,15 +4,15 @@
 
 # TechBites Downloader
 
-**Download anything. Keep everything. Pay nothing.**
+**Download anything. Keep everything. Free during early access.**
 
-A fast, free download manager for Windows. Videos, music, torrents, whole sites and big files, all in one clean app, with no account and no ads.
+A fast download manager for Windows, free during early access. Videos, music, torrents, whole sites and big files, all in one clean app, with no account and no ads.
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-F39126?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/SamirMasoudTechBites/Tech-Bites-Downloader/releases/latest)
 
 [![Latest release](https://img.shields.io/github/v/release/SamirMasoudTechBites/Tech-Bites-Downloader?style=flat-square&color=F39126&label=latest)](https://github.com/SamirMasoudTechBites/Tech-Bites-Downloader/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/SamirMasoudTechBites/Tech-Bites-Downloader/total?style=flat-square&color=18181B)](https://github.com/SamirMasoudTechBites/Tech-Bites-Downloader/releases)
-![Price](https://img.shields.io/badge/price-free-3DCC91?style=flat-square)
+![Price](https://img.shields.io/badge/price-free%20during%20early%20access-3DCC91?style=flat-square)
 ![Languages](https://img.shields.io/badge/UI-English%20%7C%20العربية-17CFE3?style=flat-square)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/TudCkmZqss)
 
@@ -26,7 +26,7 @@ A fast, free download manager for Windows. Videos, music, torrents, whole sites 
 
 | | |
 |---|---|
-| **100% free** | Not a trial, not freemium. No ads, no locked features. |
+| **Free during early access** | Every feature is unlocked, with no ads. |
 | **No account** | Nothing to sign up for. |
 | **Private** | Your links, files and torrents are never sent to us. |
 | **Open updates** | New versions come from this public repo. |
@@ -97,7 +97,7 @@ A fast, free download manager for Windows. Videos, music, torrents, whole sites 
 
 ## FAQ
 
-<details><summary><b>Is it really free?</b></summary>Yes. No trial, no ads, no account. Donations are optional.</details>
+<details><summary><b>Is it really free?</b></summary>Yes, during early access. Every feature is unlocked, with no ads and no account. Donations are optional.</details>
 <details><summary><b>Does it work on Mac or Linux?</b></summary>Not yet. Windows only.</details>
 <details><summary><b>Which sites are supported?</b></summary>Thousands of video and audio sites through yt-dlp, plus any direct file link, HLS stream, magnet link or <code>.torrent</code> file. DRM-protected streams (like Netflix) are not supported.</details>
 <details><summary><b>Can it download from YouTube?</b></summary>Yes, through the Media page and the browser extension. Only download content you have the right to save.</details>
@@ -120,9 +120,9 @@ Free ways to help: ⭐ star this repo, share it with a friend, or report a bug.
 
 ## بالعربي
 
-**تك بايتس فيتش** برنامج تنزيل سريع ومجاني لويندوز: فيديو وصوت وتورنت وملفات كبيرة ومواقع كاملة، كله في برنامج واحد. من غير حساب ومن غير إعلانات.
+**تك بايتس فيتش** برنامج تنزيل سريع لويندوز، مجاني خلال فترة الوصول المبكر: فيديو وصوت وتورنت وملفات كبيرة ومواقع كاملة، كله في برنامج واحد. من غير حساب ومن غير إعلانات.
 
-- **مجاني 100%**: مش تجربة ولا نسخة ناقصة.
+- **مجاني خلال فترة الوصول المبكر**: كل المميزات مفتوحة.
 - **تنزيل أسرع**: الملف بيتقسم لأجزاء بتتنزل مع بعض، ولو النت فصل بيكمل لوحده.
 - **فيديو وصوت**: الصق الرابط واختار الجودة، وPlaylist كاملة وترجمة.
 - **تورنت**، **إضافة للمتصفح** (Chrome وEdge وBrave وFirefox)، و**Site Grabber**.
